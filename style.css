@@ -1,0 +1,77 @@
+:root {
+    --cor-fundo: #000011;
+    --cor-principal: #0a1a2f;
+    --cor-secundaria: #10254a; 
+    --cor-destaque: #4fc3f7;
+    --cor-texto: #cce7ff;
+    --cor-botao-hover-bg: #81d4fa;
+    --cor-botao-hover-texto: #001f3f;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.caixa-principal {
+    background: linear-gradient(135deg, #0a1a2f 0%, #05204a 100%);
+    border-radius: 15px;
+    box-shadow: 0 0 20px var(--cor-destaque);
+    width: 90%;
+    max-width: 600px;
+    padding: 25px 30px;
+    text-align: center;
+}
+
+h1 {
+    color: var(--cor-destaque);
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 8px var(--cor-destaque);
+}
+
+.caixa-perguntas {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    min-height: 80px;
+}
+
+button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 7px 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background-color: var(--cor-botao-hover-bg);
+    color: var(--cor-botao-hover-texto);
+    box-shadow: 0 0 10px var(--cor-destaque);
+}
+
+.caixa-resultado {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #031322aa;
+    border-radius: 10px;
+    box-shadow: inset 0 0 10px #0a4c91aa;
+    min-height: 100px;
+}
+
+.texto-resultado {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: var(--cor-texto);
+}
